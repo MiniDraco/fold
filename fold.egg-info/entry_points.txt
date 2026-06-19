@@ -1,0 +1,3 @@
+[console_scripts]
+fold = fold.cli:app
+fold-coordinator = fold.coordinator.__main__:main
